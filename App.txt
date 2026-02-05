@@ -1,0 +1,4 @@
+Proyecto: Pruebas Rapidas
+Version: 1.0.0
+Estado: Inicial
+
